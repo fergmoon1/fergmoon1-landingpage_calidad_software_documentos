@@ -1,0 +1,872 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Documentos Completos de Calidad - Formato Excel</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Arial, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1600px;
+            margin: 0 auto;
+        }
+        
+        .header {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+            margin-bottom: 25px;
+            text-align: center;
+        }
+        
+        h1 {
+            color: #2c3e50;
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        
+        .subtitle {
+            color: #7f8c8d;
+            font-size: 1.2rem;
+        }
+        
+        .section {
+            background: white;
+            border-radius: 10px;
+            padding: 25px;
+            margin-bottom: 25px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+        }
+        
+        .section-title {
+            color: #2c3e50;
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #3498db;
+            display: flex;
+            align-items: center;
+        }
+        
+        .section-title i {
+            margin-right: 10px;
+            color: #3498db;
+        }
+        
+        .excel-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            font-size: 0.9rem;
+        }
+        
+        .excel-table th {
+            background: #3498db;
+            color: white;
+            font-weight: 600;
+            padding: 12px 8px;
+            text-align: left;
+            border: 1px solid #2980b9;
+        }
+        
+        .excel-table td {
+            padding: 10px 8px;
+            border: 1px solid #ddd;
+            vertical-align: top;
+        }
+        
+        .excel-table tr:nth-child(even) {
+            background-color: #f8f9fa;
+        }
+        
+        .excel-table tr:hover {
+            background-color: #e3f2fd;
+        }
+        
+        .required {
+            background: #e74c3c;
+            color: white;
+            padding: 3px 8px;
+            border-radius: 3px;
+            font-size: 0.8rem;
+            display: inline-block;
+        }
+        
+        .optional {
+            background: #95a5a6;
+            color: white;
+            padding: 3px 8px;
+            border-radius: 3px;
+            font-size: 0.8rem;
+            display: inline-block;
+        }
+        
+        .note {
+            background: #e3f2fd;
+            padding: 15px;
+            border-left: 4px solid #3498db;
+            margin: 15px 0;
+            border-radius: 4px;
+            font-style: italic;
+        }
+        
+        .footer {
+            text-align: center;
+            color: white;
+            margin-top: 30px;
+            padding: 20px;
+        }
+        
+        .download-btn {
+            background: #27ae60;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: 600;
+            margin: 10px 5px;
+            transition: background 0.3s;
+        }
+        
+        .download-btn:hover {
+            background: #219653;
+        }
+        
+        .category-badge {
+            background: #9b59b6;
+            color: white;
+            padding: 3px 8px;
+            border-radius: 3px;
+            font-size: 0.7rem;
+            display: inline-block;
+            margin-right: 5px;
+        }
+        
+        @media (max-width: 768px) {
+            .excel-table {
+                display: block;
+                overflow-x: auto;
+                white-space: nowrap;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📊 Documentos Completos de Aseguramiento de Calidad</h1>
+            <p class="subtitle">Todos los formatos en estilo Excel basados en estándares ISO/IEC 25000, CMMI, IEEE 829 e ISO/IEC/IEEE 29119-3</p>
+            <div>
+                <button class="download-btn">📥 Exportar a Excel</button>
+                <button class="download-btn">🖨️ Imprimir Documentación</button>
+            </div>
+        </div>
+
+        <!-- Plan de Pruebas -->
+        <div class="section">
+            <div class="section-title">
+                <i>📋</i> 1. PLAN DE PRUEBAS
+            </div>
+            <div class="note">
+                <strong>Propósito:</strong> Documentar el enfoque, recursos, cronograma y estrategia para las actividades de prueba del proyecto.
+            </div>
+            
+            <table class="excel-table">
+                <thead>
+                    <tr>
+                        <th width="20%">ELEMENTO</th>
+                        <th width="35%">DESCRIPCIÓN / CONTENIDO</th>
+                        <th width="15%">RESPONSABLE</th>
+                        <th width="10%">ESTADO</th>
+                        <th width="10%">PRIORIDAD</th>
+                        <th width="10%">FASE</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Identificación del Proyecto</strong></td>
+                        <td>Nombre del proyecto, versión, código único, fecha de creación</td>
+                        <td>Líder de Calidad</td>
+                        <td><span class="required">OBLIGATORIO</span></td>
+                        <td>Alta</td>
+                        <td>Inicio</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Objetivos de las Pruebas</strong></td>
+                        <td>Metas específicas a alcanzar con las actividades de prueba</td>
+                        <td>Líder de Calidad</td>
+                        <td><span class="required">OBLIGATORIO</span></td>
+                        <td>Alta</td>
+                        <td>Planificación</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Alcance</strong></td>
+                        <td>Funcionalidades incluidas y excluidas de las pruebas</td>
+                        <td>Arquitecto de Software</td>
+                        <td><span class="required">OBLIGATORIO</span></td>
+                        <td>Alta</td>
+                        <td>Planificación</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Estrategia de Pruebas</strong></td>
+                        <td>Enfoque general, tipos de pruebas a realizar, niveles de prueba</td>
+                        <td>Líder de Calidad</td>
+                        <td><span class="required">OBLIGATORIO</span></td>
+                        <td>Alta</td>
+                        <td>Planificación</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Criterios de Entrada/Salida</strong></td>
+                        <td>Condiciones para iniciar/finalizar pruebas por cada nivel</td>
+                        <td>Líder de Calidad</td>
+                        <td><span class="required">OBLIGATORIO</span></td>
+                        <td>Alta</td>
+                        <td>Planificación</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Recursos</strong></td>
+                        <td>Personal, herramientas, entornos, infraestructura necesaria</td>
+                        <td>Gerente de Proyecto</td>
+                        <td><span class="required">OBLIGATORIO</span></td>
+                        <td>Alta</td>
+                        <td>Planificación</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Cronograma</strong></td>
+                        <td>Fechas clave, hitos, duración estimada por actividad</td>
+                        <td>Gerente de Proyecto</td>
+                        <td><span class="required">OBLIGATORIO</span></td>
+                        <td>Alta</td>
+                        <td>Planificación</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Riesgos y Contingencias</strong></td>
+                        <td>Identificación de riesgos y planes de mitigación</td>
+                        <td>Líder de Calidad</td>
+                        <td><span class="required">OBLIGATORIO</span></td>
+                        <td>Media</td>
+                        <td>Planificación</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Criterios de Aceptación</strong></td>
+                        <td>Métricas y condiciones para considerar exitosas las pruebas</td>
+                        <td>Product Owner</td>
+                        <td><span class="required">OBLIGATORIO</span></td>
+                        <td>Alta</td>
+                        <td>Validación</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Entregables</strong></td>
+                        <td>Documentos y artefactos a generar durante las pruebas</td>
+                        <td>Líder de Calidad</td>
+                        <td><span class="required">OBLIGATORIO</span></td>
+                        <td>Alta</td>
+                        <td>Cierre</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Casos de Prueba -->
+        <div class="section">
+            <div class="section-title">
+                <i>🧪</i> 2. CASOS DE PRUEBA
+            </div>
+            <div class="note">
+                <strong>Propósito:</strong> Especificar condiciones y pasos para verificar que una funcionalidad funciona según lo requerido.
+            </div>
+            
+            <table class="excel-table">
+                <thead>
+                    <tr>
+                        <th width="12%">ELEMENTO</th>
+                        <th width="30%">DESCRIPCIÓN / CONTENIDO</th>
+                        <th width="18%">EJEMPLO</th>
+                        <th width="10%">TIPO DATO</th>
+                        <th width="10%">ESTADO</th>
+                        <th width="10%">PRIORIDAD</th>
+                        <th width="10%">TIPO PRUEBA</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>ID del Caso</strong></td>
+                        <td>Identificador único alfanumérico</td>
+                        <td>TC-LG-001</td>
+                        <td>Texto</td>
+                        <td><span class="required">OBLIGATORIO</span></td>
+                        <td>Alta</td>
+                        <td>Todos</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Nombre</strong></td>
+                        <td>Descripción concisa del caso de prueba</td>
+                        <td>Inicio de sesión exitoso</td>
+                        <td>Texto</td>
+                        <td><span class="required">OBLIGATORIO</span></td>
+                        <td>Alta</td>
+                        <td>Todos</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Objetivo</strong></td>
+                        <td>Propósito específico de la prueba</td>
+                        <td>Verificar autenticación con credenciales válidas</td>
+                        <td>Texto</td>
+                        <td><span class="required">OBLIGATORIO</span></td>
+                        <td>Alta</td>
+                        <td>Todos</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Prioridad</strong></td>
+                        <td>Nivel de importancia (Alta, Media, Baja)</td>
+                        <td>Alta</td>
+                        <td>Lista</td>
+                        <td><span class="required">OBLIGATORIO</span></td>
+                        <td>Alta</td>
+                        <td>Todos</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Requisito Asociado</strong></td>
+                        <td>ID del requisito que se está verificando</td>
+                        <td>REQ-AUTH-001</td>
+                        <td>Texto</td>
+                        <td><span class="required">OBLIGATORIO</span></td>
+                        <td>Alta</td>
+                        <td>Todos</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Precondiciones</strong></td>
+                        <td>Estado necesario del sistema antes de ejecutar</td>
+                        <td>Usuario registrado en el sistema</td>
+                        <td>Texto</td>
+                        <td><span class="required">OBLIGATORIO</span></td>
+                        <td>Alta</td>
+                        <td>Todos</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Pasos de Ejecución</strong></td>
+                        <td>Secuencia detallada de acciones a realizar</td>
+                        <td>1. Ingresar usuario<br>2. Ingresar contraseña<br>3. Clic en "Ingresar"</td>
+                        <td>Texto</td>
+                        <td><span class="required">OBLIGATORIO</span></td>
+                        <td>Alta</td>
+                        <td>Todos</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Datos de Prueba</strong></td>
+                        <td>Valores específicos a utilizar en la prueba</td>
+                        <td>Usuario: admin, Contraseña: Admin123</td>
+                        <td>Texto</td>
+                        <td><span class="required">OBLIGATORIO</span></td>
+                        <td>Alta</td>
+                        <td>Todos</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Resultado Esperado</strong></td>
+                        <td>Comportamiento esperado del sistema</td>
+                        <td>Redirección a dashboard principal</td>
+                        <td>Texto</td>
+                        <td><span class="required">OBLIGATORIO</span></td>
+                        <td>Alta</td>
+                        <td>Todos</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Resultado Real</strong></td>
+                        <td>Comportamiento observado durante la ejecución</td>
+                        <td>[Se completa durante ejecución]</td>
+                        <td>Texto</td>
+                        <td><span class="required">OBLIGATORIO</span></td>
+                        <td>Alta</td>
+                        <td>Todos</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Estado</strong></td>
+                        <td>Resultado de la ejecución (Éxito, Fallo, No Ejecutado)</td>
+                        <td>Éxito</td>
+                        <td>Lista</td>
+                        <td><span class="required">OBLIGATORIO</span></td>
+                        <td>Alta</td>
+                        <td>Todos</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Evidencias</strong></td>
+                        <td>Capturas, logs u otros elementos de soporte</td>
+                        <td>screenshot_login.png</td>
+                        <td>Archivo</td>
+                        <td><span class="optional">OPCIONAL</span></td>
+                        <td>Baja</td>
+                        <td>Todos</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Scripts de Prueba -->
+        <div class="section">
+            <div class="section-title">
+                <i>⚙️</i> 3. SCRIPTS DE PRUEBA
+            </div>
+            <div class="note">
+                <strong>Propósito:</strong> Conjunto de instrucciones detalladas para ejecutar pruebas manuales o automatizadas.
+            </div>
+            
+            <table class="excel-table">
+                <thead>
+                    <tr>
+                        <th width="15%">ELEMENTO</th>
+                        <th width="40%">DESCRIPCIÓN / CONTENIDO</th>
+                        <th width="15%">TIPO</th>
+                        <th width="10%">ESTADO</th>
+                        <th width="10%">EJECUCIÓN</th>
+                        <th width="10%">HERRAMIENTA</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>ID del Script</strong></td>
+                        <td>Identificador único del script de prueba</td>
+                        <td>Ambos</td>
+                        <td><span class="required">OBLIGATORIO</span></td>
+                        <td>Automática</td>
+                        <td>Todas</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Nombre</strong></td>
+                        <td>Descripción clara del propósito del script</td>
+                        <td>Ambos</td>
+                        <td><span class="required">OBLIGATORIO</span></td>
+                        <td>Ambas</td>
+                        <td>Todas</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Objetivo</strong></td>
+                        <td>Función específica que verifica el script</td>
+                        <td>Ambos</td>
+                        <td><span class="required">OBLIGATORIO</span></td>
+                        <td>Ambas</td>
+                        <td>Todas</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Tecnología/Herramienta</strong></td>
+                        <td>Framework o herramienta utilizada</td>
+                        <td>Automático</td>
+                        <td><span class="required">OBLIGATORIO</span></td>
+                        <td>Automática</td>
+                        <td>Selenium</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Precondiciones</strong></td>
+                        <td>Configuración necesaria antes de ejecutar</td>
+                        <td>Ambos</td>
+                        <td><span class="required">OBLIGATORIO</span></td>
+                        <td>Ambas</td>
+                        <td>Todas</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Pasos de Ejecución</strong></td>
+                        <td>Secuencia detallada de acciones</td>
+                        <td>Manual</td>
+                        <td><span class="required">OBLIGATORIO</span></td>
+                        <td>Manual</td>
+                        <td>N/A</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Código/Comandos</strong></td>
+                        <td>Instrucciones ejecutables para la prueba</td>
+                        <td>Automático</td>
+                        <td><span class="required">OBLIGATORIO</span></td>
+                        <td>Automática</td>
+                        <td>Java/Python</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Puntos de Verificación</strong></td>
+                        <td>Elementos específicos a validar durante la ejecución</td>
+                        <td>Ambos</td>
+                        <td><span class="required">OBLIGATORIO</span></td>
+                        <td>Ambas</td>
+                        <td>Todas</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Datos de Prueba</strong></td>
+                        <td>Valores de entrada y parámetros requeridos</td>
+                        <td>Ambos</td>
+                        <td><span class="required">OBLIGATORIO</span></td>
+                        <td>Ambas</td>
+                        <td>Todas</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Resultados Esperados</strong></td>
+                        <td>Comportamiento esperado para cada verificación</td>
+                        <td>Ambos</td>
+                        <td><span class="required">OBLIGATORIO</span></td>
+                        <td>Ambas</td>
+                        <td>Todas</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Criterios de Éxito</strong></td>
+                        <td>Condiciones para considerar exitoso el script</td>
+                        <td>Ambos</td>
+                        <td><span class="required">OBLIGATORIO</span></td>
+                        <td>Ambas</td>
+                        <td>Todas</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Manejo de Errores</strong></td>
+                        <td>Comportamiento ante escenarios de fallo</td>
+                        <td>Automático</td>
+                        <td><span class="required">OBLIGATORIO</span></td>
+                        <td>Automática</td>
+                        <td>Framework</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Formatos PSP -->
+        <div class="section">
+            <div class="section-title">
+                <i>📈</i> 4. FORMATOS PSP (PROCESO PERSONAL DE SOFTWARE)
+            </div>
+            <div class="note">
+                <strong>Propósito:</strong> Registrar métricas de tiempo y defectos para mejora continua individual.
+            </div>
+            
+            <table class="excel-table">
+                <thead>
+                    <tr>
+                        <th width="15%">FORMATO</th>
+                        <th width="45%">ELEMENTOS / CONTENIDO</th>
+                        <th width="10%">FRECUENCIA</th>
+                        <th width="10%">RESPONSABLE</th>
+                        <th width="10%">ESTADO</th>
+                        <th width="10%">MÉTRICA</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Registro de Tiempo</strong></td>
+                        <td>
+                            • Fecha y hora de inicio/fin<br>
+                            • Actividad realizada<br>
+                            • Fase del proyecto<br>
+                            • Interrupciones (minutos)<br>
+                            • Tiempo neto dedicado
+                        </td>
+                        <td>Por actividad</td>
+                        <td>Desarrollador</td>
+                        <td><span class="required">OBLIGATORIO</span></td>
+                        <td>Tiempo</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Registro de Defectos</strong></td>
+                        <td>
+                            • Fecha de introducción/detección<br>
+                            • Tipo de defecto (10 categorías)<br>
+                            • Fase de introducción/detección<br>
+                            • Tiempo de corrección<br>
+                            • Descripción del defecto
+                        </td>
+                        <td>Por defecto</td>
+                        <td>Desarrollador</td>
+                        <td><span class="required">OBLIGATORIO</span></td>
+                        <td>Calidad</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Resumen del Plan del Proyecto</strong></td>
+                        <td>
+                            • Tiempo planificado vs real por fase<br>
+                            • Defectos introducidos/removidos<br>
+                            • Tamaño del producto (LDC)<br>
+                            • Porcentajes de cumplimiento
+                        </td>
+                        <td>Por iteración</td>
+                        <td>Desarrollador</td>
+                        <td><span class="required">OBLIGATORIO</span></td>
+                        <td>Productividad</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Plan de Mejora Personal</strong></td>
+                        <td>
+                            • Áreas de mejora identificadas<br>
+                            • Acciones específicas planificadas<br>
+                            • Métricas objetivo<br>
+                            • Fechas de revisión
+                        </td>
+                        <td>Mensual</td>
+                        <td>Desarrollador</td>
+                        <td><span class="optional">OPCIONAL</span></td>
+                        <td>Mejora</td>
+                    </tr>
+                </tbody>
+            </table>
+            
+            <div class="note">
+                <strong>Tipos de Defectos PSP (10 categorías):</strong><br>
+                10-Documentación, 20-Sintaxis, 30-Asignación, 40-Interfaz, 50-Base de datos, 60-Funcionalidad, 70-Sistema, 80-Ambiente, 90-Comunicación, 100-Otros
+            </div>
+        </div>
+
+        <!-- Listas de Chequeo -->
+        <div class="section">
+            <div class="section-title">
+                <i>✅</i> 5. LISTAS DE CHEQUEO (CHECKLISTS)
+            </div>
+            <div class="note">
+                <strong>Propósito:</strong> Verificar sistemáticamente el cumplimiento de criterios específicos.
+            </div>
+            
+            <table class="excel-table">
+                <thead>
+                    <tr>
+                        <th width="20%">CHECKLIST</th>
+                        <th width="45%">ELEMENTOS A VERIFICAR</th>
+                        <th width="10%">MOMENTO DE USO</th>
+                        <th width="10%">RESPONSABLE</th>
+                        <th width="15%">CRITERIO APROBACIÓN</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Criterios de Aceptación</strong></td>
+                        <td>
+                            • Todos los requisitos funcionales implementados<br>
+                            • Cumplimiento de requisitos no funcionales<br>
+                            • Documentación completa<br>
+                            • Pruebas exitosas (≥95%)
+                        </td>
+                        <td>Pre-entrega</td>
+                        <td>Product Owner</td>
+                        <td>100% criterios</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Requisitos No Funcionales</strong></td>
+                        <td>
+                            • Rendimiento (tiempos de respuesta)<br>
+                            • Seguridad (autenticación, autorización)<br>
+                            • Usabilidad (navegación, interfaz)<br>
+                            • Compatibilidad (navegadores, dispositivos)
+                        </td>
+                        <td>Diseño y Pruebas</td>
+                        <td>Arquitecto</td>
+                        <td>Cumplimiento total</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Preparación Entorno Pruebas</strong></td>
+                        <td>
+                            • Servidores configurados<br>
+                            • Bases de datos restauradas<br>
+                            • Datos de prueba cargados<br>
+                            • Usuarios de prueba creados<br>
+                            • Herramientas instaladas
+                        </td>
+                        <td>Pre-pruebas</td>
+                        <td>Administrador</td>
+                        <td>100% preparado</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Revisión de Código</strong></td>
+                        <td>
+                            • Estándares de codificación<br>
+                            • Comentarios adecuados<br>
+                            • Manejo de errores<br>
+                            • Complejidad ciclomática<br>
+                            • Pruebas unitarias
+                        </td>
+                        <td>Pre-integracion</td>
+                        <td>Líder Técnico</td>
+                        <td>0 bloqueantes</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Cierre de Sprint/Iteración</strong></td>
+                        <td>
+                            • Todas las tareas completadas<br>
+                            • Criterios de aceptación cumplidos<br>
+                            • Pruebas ejecutadas<br>
+                            • Documentación actualizada<br>
+                            • Retroalimentación recopilada
+                        </td>
+                        <td>Fin de iteración</td>
+                        <td>Scrum Master</td>
+                        <td>100% completado</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Plantillas -->
+        <div class="section">
+            <div class="section-title">
+                <i>📄</i> 6. PLANTILLAS DE DOCUMENTACIÓN
+            </div>
+            <div class="note">
+                <strong>Propósito:</strong> Estandarizar formatos para documentación de calidad.
+            </div>
+            
+            <table class="excel-table">
+                <thead>
+                    <tr>
+                        <th width="20%">PLANTILLA</th>
+                        <th width="50%">CONTENIDO / ESTRUCTURA</th>
+                        <th width="15%">APLICACIÓN</th>
+                        <th width="15%">FORMATO</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Reporte de Defectos</strong></td>
+                        <td>
+                            • ID único del defecto<br>
+                            • Resumen y descripción detallada<br>
+                            • Pasos para reproducir<br>
+                            • Comportamiento esperado vs real<br>
+                            • Severidad y prioridad<br>
+                            • Capturas/evidencias<br>
+                            • Entorno y configuración
+                        </td>
+                        <td>Todos los proyectos</td>
+                        <td>Word/PDF</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Informe de Resultados de Pruebas</strong></td>
+                        <td>
+                            • Resumen ejecutivo<br>
+                            • Métricas (ejecutadas, exitosas, fallidas)<br>
+                            • Análisis de defectos por categoría<br>
+                            • Riesgos identificados<br>
+                            • Recomendaciones<br>
+                            • Plan de acción
+                        </td>
+                        <td>Por ciclo de pruebas</td>
+                        <td>Excel/PDF</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Plan de Pruebas Ágil</strong></td>
+                        <td>
+                            • Alcance por sprint<br>
+                            • Estrategia de pruebas<br>
+                            • Criterios de aceptación<br>
+                            • Definición de "Terminado"<br>
+                            • Roles y responsabilidades<br>
+                            • Entregables por sprint
+                        </td>
+                        <td>Proyectos ágiles</td>
+                        <td>Word/Confluence</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Formato de Retrospectiva</strong></td>
+                        <td>
+                            • Qué salió bien<br>
+                            • Qué se puede mejorar<br>
+                            • Insights y aprendizajes<br>
+                            • Plan de acción con responsables<br>
+                            • Métricas de satisfacción
+                        </td>
+                        <td>Fin de cada iteración</td>
+                        <td>Excel/Miro</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Acta de Reunión de Calidad</strong></td>
+                        <td>
+                            • Fecha, participantes<br>
+                            • Temas tratados<br>
+                            • Decisiones tomadas<br>
+                            • Acciones asignadas<br>
+                            • Fechas de seguimiento
+                        </td>
+                        <td>Reuniones periódicas</td>
+                        <td>Word/PDF</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Artefactos de Pruebas -->
+        <div class="section">
+            <div class="section-title">
+                <i>📦</i> 7. ARTEFACTOS DE PRUEBAS (ISO/IEC/IEEE 29119-3)
+            </div>
+            <div class="note">
+                <strong>Propósito:</strong> Productos resultantes del proceso de desarrollo según estándares internacionales.
+            </div>
+            
+            <table class="excel-table">
+                <thead>
+                    <tr>
+                        <th width="15%">FASE</th>
+                        <th width="25%">ARTEFACTO</th>
+                        <th width="45%">CONTENIDO / PROPÓSITO</th>
+                        <th width="15%">ESTÁNDAR</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td rowspan="3"><strong>Planificación</strong></td>
+                        <td>Plan de Pruebas</td>
+                        <td>Documento que describe el enfoque sistemático para probar un sistema</td>
+                        <td>IEEE 829</td>
+                    </tr>
+                    <tr>
+                        <td>Estrategia de Pruebas</td>
+                        <td>Enfoque general y objetivos de las actividades de prueba</td>
+                        <td>ISO 29119</td>
+                    </tr>
+                    <tr>
+                        <td>Plan de Gestión de Configuración</td>
+                        <td>Control de versiones de artefactos de prueba</td>
+                        <td>ISO 25000</td>
+                    </tr>
+                    <tr>
+                        <td rowspan="4"><strong>Diseño/Construcción</strong></td>
+                        <td>Especificación de Diseño de Pruebas</td>
+                        <td>Detalles de los casos de prueba y condiciones</td>
+                        <td>IEEE 829</td>
+                    </tr>
+                    <tr>
+                        <td>Especificación de Datos de Prueba</td>
+                        <td>Datos de entrada y resultados esperados</td>
+                        <td>ISO 29119</td>
+                    </tr>
+                    <tr>
+                        <td>Scripts de Prueba Automatizados</td>
+                        <td>Código para ejecución automática de pruebas</td>
+                        <td>Práctica</td>
+                    </tr>
+                    <tr>
+                        <td>Procedimientos de Prueba</td>
+                        <td>Instrucciones detalladas para ejecución manual</td>
+                        <td>IEEE 829</td>
+                    </tr>
+                    <tr>
+                        <td rowspan="4"><strong>Ejecución</strong></td>
+                        <td>Registro de Ejecución de Pruebas</td>
+                        <td>Resultados detallados de cada ejecución</td>
+                        <td>ISO 29119</td>
+                    </tr>
+                    <tr>
+                        <td>Reporte de Incidentes/Defectos</td>
+                        <td>Registro de problemas encontrados durante pruebas</td>
+                        <td>IEEE 1044</td>
+                    </tr>
+                    <tr>
+                        <td>Logs de Pruebas</td>
+                        <td>Registros detallados de ejecución automática</td>
+                        <td>Práctica</td>
+                    </tr>
+                    <tr>
+                        <td>Evidencias de Pruebas</td>
+                        <td>Capturas, videos, logs que documentan resultados</td>
+                        <td>ISO 29119
